@@ -2,7 +2,7 @@
 
 # 💡 Blink
 
-*راه اندازی LED چشمک زن با آردوینو با سه الگوریتم متفاوت*
+*Blinking an LED with Arduino using three different algorithms*
 
 [![C++](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/FoadTeymoori/Blink)
 
@@ -10,7 +10,7 @@
 
 
 ```cpp
-// الگوریتم ۱: استفاده از ال ای دی داخلی آردوینو
+// Algorithm 1: Using the Arduino built-in LED
 
 void setup() {
 
@@ -26,7 +26,7 @@ void loop() {
 }
 
 
-// الگوریتم ۲: استفاده از پایه ۱۳
+// Algorithm 2: Using pin 13
 
 void setup() {
   pinMode(13, OUTPUT);
@@ -41,7 +41,7 @@ void loop() {
 }
 
 
-// الگوریتم ۳: استفاده از پایه ۲
+// Algorithm 3: Using pin 2
 int LED = 2;
 
 
@@ -56,3 +56,5 @@ void loop() {
   digitalWrite(LED, LOW);
   delay(1000);
 }
+
+```
