@@ -9,7 +9,10 @@
 </div>
 
 // الگوریتم ۱: استفاده از LED داخلی آردوینو
+
+```cpp
 void setup() {
+
   pinMode(LED_BUILTIN, OUTPUT);
 }
 
@@ -23,6 +26,7 @@ void loop() {
 
 
 // الگوریتم ۲: استفاده از پایه ۱۳
+
 void setup() {
   pinMode(13, OUTPUT);
 }
@@ -38,6 +42,7 @@ void loop() {
 
 // الگوریتم ۳: استفاده از پایه ۲
 int LED = 2;
+
 
 void setup() {
   pinMode(LED, OUTPUT);
