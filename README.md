@@ -7,28 +7,36 @@
 [![C++](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/FoadTeymoori/Blink)
 
 </div>
-/////////////////////////////////////1 Power By Foad
+
+// الگوریتم ۱: استفاده از LED داخلی آردوینو
 void setup() {
   pinMode(LED_BUILTIN, OUTPUT);
 }
+
 void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);  
-  delay(1000);                     
-  digitalWrite(LED_BUILTIN, LOW);   
-  delay(1000);                      
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(1000);
+
+  digitalWrite(LED_BUILTIN, LOW);
+  delay(1000);
 }
-//////////////////////////////////////2
+
+
+// الگوریتم ۲: استفاده از پایه ۱۳
 void setup() {
   pinMode(13, OUTPUT);
 }
 
 void loop() {
-  digitalWrite(13, HIGH);  
-  delay(1000);                     
-  digitalWrite(13, LOW);   
-  delay(1000);                      
+  digitalWrite(13, HIGH);
+  delay(1000);
+
+  digitalWrite(13, LOW);
+  delay(1000);
 }
-//////////////////////////////////////3 
+
+
+// الگوریتم ۳: استفاده از پایه ۲
 int LED = 2;
 
 void setup() {
@@ -36,8 +44,9 @@ void setup() {
 }
 
 void loop() {
-  digitalWrite(LED, HIGH);  
-  delay(1000);                     
-  digitalWrite(LED, LOW);   
-  delay(1000);                      
+  digitalWrite(LED, HIGH);
+  delay(1000);
+
+  digitalWrite(LED, LOW);
+  delay(1000);
 }
